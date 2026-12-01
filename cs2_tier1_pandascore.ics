@@ -3,11 +3,53 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[CCT Europe Closed Qualifier: Series #16] MOUZ NXT vs Sökerorg | 
- Play-In
-DTSTART;TZID=Europe/Paris:20261130T190000
-DTEND;TZID=Europe/Paris:20261130T220000
-DESCRIPTION:Compétition : CCT Europe Closed Qualifier: Series #16\nÉtape
-  : Play-In\nFormat : BO3\nDonnées : PandaScore
+SUMMARY:[PGL Major Singapore] Spirit vs Astralis | Stage 3
+DTSTART;TZID=Europe/Paris:20261202T073000
+DTEND;TZID=Europe/Paris:20261202T103000
+DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
+  BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PGL Major Singapore] MOUZ vs FUT Esports | Stage 3
+DTSTART;TZID=Europe/Paris:20261202T073000
+DTEND;TZID=Europe/Paris:20261202T103000
+DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
+  BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PGL Major Singapore] Legacy vs Natus Vincere | Stage 3
+DTSTART;TZID=Europe/Paris:20261202T100000
+DTEND;TZID=Europe/Paris:20261202T130000
+DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
+  BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PGL Major Singapore] Vitality vs G2 | Stage 3
+DTSTART;TZID=Europe/Paris:20261202T100000
+DTEND;TZID=Europe/Paris:20261202T130000
+DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
+  BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PGL Major Singapore] Aurora Gaming vs 1WIN | Stage 3
+DTSTART;TZID=Europe/Paris:20261202T123000
+DTEND;TZID=Europe/Paris:20261202T153000
+DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
+  BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CCT Europe] Butterfly vs MOUZ NXT | Group Stage
+DTSTART;TZID=Europe/Paris:20261202T190000
+DTEND;TZID=Europe/Paris:20261202T220000
+DESCRIPTION:Compétition : CCT Europe\nÉtape : Group Stage\nFormat : BO3
+ \nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ESL Challenger League Europe Cup #13] PRIVATE vs MOUZ NXT | Group
+  B
+DTSTART;TZID=Europe/Paris:20261203T150000
+DTEND;TZID=Europe/Paris:20261203T180000
+DESCRIPTION:Compétition : ESL Challenger League Europe Cup #13\nÉtape : 
+ Group B\nFormat : BO3\nDonnées : PandaScore
 END:VEVENT
 END:VCALENDAR
