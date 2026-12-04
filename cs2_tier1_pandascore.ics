@@ -3,59 +3,38 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] Spirit vs Nemiga | Stage 3
-DTSTART;TZID=Europe/Paris:20261203T050000
-DTEND;TZID=Europe/Paris:20261203T080000
+SUMMARY:[PGL Major Singapore] Natus Vincere vs Vitality | Stage 3
+DTSTART;TZID=Europe/Paris:20261204T073000
+DTEND;TZID=Europe/Paris:20261204T103000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
   BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] MOUZ vs 100 Thieves | Stage 3
-DTSTART;TZID=Europe/Paris:20261203T050000
-DTEND;TZID=Europe/Paris:20261203T080000
+SUMMARY:[PGL Major Singapore] Astralis vs BB Team | Stage 3
+DTSTART;TZID=Europe/Paris:20261204T100000
+DTEND;TZID=Europe/Paris:20261204T130000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
   BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] FUT Esports vs G2 | Stage 3
-DTSTART;TZID=Europe/Paris:20261203T073000
-DTEND;TZID=Europe/Paris:20261203T103000
+SUMMARY:[PGL Major Singapore] FUT Esports vs Spirit | Stage 3
+DTSTART;TZID=Europe/Paris:20261204T100000
+DTEND;TZID=Europe/Paris:20261204T130000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
   BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CCT Europe] FORZE Reload vs MOUZ NXT | Group Stage
-DTSTART;TZID=Europe/Paris:20261203T100000
-DTEND;TZID=Europe/Paris:20261203T130000
-DESCRIPTION:Compétition : CCT Europe\nÉtape : Group Stage\nFormat : BO3
- \nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] Vitality vs Astralis | Stage 3
-DTSTART;TZID=Europe/Paris:20261203T100000
-DTEND;TZID=Europe/Paris:20261203T130000
-DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
-  BO3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] FURIA vs Natus Vincere | Stage 3
-DTSTART;TZID=Europe/Paris:20261203T123000
-DTEND;TZID=Europe/Paris:20261203T153000
-DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
-  BO3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] Aurora Gaming vs NIP | Stage 3
-DTSTART;TZID=Europe/Paris:20261203T123000
-DTEND;TZID=Europe/Paris:20261203T153000
+SUMMARY:[PGL Major Singapore] Aurora Gaming vs 100 Thieves | Stage 3
+DTSTART;TZID=Europe/Paris:20261204T123000
+DTEND;TZID=Europe/Paris:20261204T153000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Stage 3\nFormat :
   BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ESL Challenger League Europe Cup #13] PRIVATE vs MOUZ NXT | Group
   B
-DTSTART;TZID=Europe/Paris:20261203T150000
-DTEND;TZID=Europe/Paris:20261203T180000
+DTSTART;TZID=Europe/Paris:20261204T150000
+DTEND;TZID=Europe/Paris:20261204T180000
 DESCRIPTION:Compétition : ESL Challenger League Europe Cup #13\nÉtape : 
  Group B\nFormat : BO3\nDonnées : PandaScore
 END:VEVENT
