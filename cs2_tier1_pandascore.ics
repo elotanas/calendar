@@ -3,21 +3,28 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] THE ONE vs Vitality | Playoffs
+SUMMARY:[PGL Major Singapore] G2 vs NIP | Playoffs
+DTSTART;TZID=Europe/Paris:20261210T100000
+DTEND;TZID=Europe/Paris:20261210T130000
+DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
+ : BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PGL Major Singapore] FUT Esports vs Natus Vincere | Playoffs
 DTSTART;TZID=Europe/Paris:20261210T130000
 DTEND;TZID=Europe/Paris:20261210T160000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
  : BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] G2 vs NIP | Playoffs
+SUMMARY:[PGL Major Singapore] THE ONE vs Vitality | Playoffs
 DTSTART;TZID=Europe/Paris:20261211T100000
 DTEND;TZID=Europe/Paris:20261211T130000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
  : BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] FUT Esports vs Natus Vincere | Playoffs
+SUMMARY:[PGL Major Singapore] FURIA vs Spirit | Playoffs
 DTSTART;TZID=Europe/Paris:20261211T130000
 DTEND;TZID=Europe/Paris:20261211T160000
 DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
