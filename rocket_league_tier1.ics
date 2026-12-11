@@ -3,10 +3,19 @@ VERSION:2.0
 PRODID:-//Calendrier Rocket League Tier 1//FR
 X-WR-CALNAME:Rocket League - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[RLCS Club Championship Kick-Off] Team Heretics vs M80 | Playoffs
-DTSTART;TZID=Europe/Paris:20261210T230000
-DTEND;TZID=Europe/Paris:20261210T234500
+SUMMARY:[RLCS Club Championship Kick-Off] FURIA Esports vs Gentle Mates | 
+ Playoffs
+DTSTART;TZID=Europe/Paris:20261212T160000
+DTEND;TZID=Europe/Paris:20261212T170000
 DESCRIPTION:Compétition : RLCS Club Championship Kick-Off\nÉtape : Playo
- ffs\nFormat : BO5\nDonnées : PandaScore
+ ffs\nFormat : BO7\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RLCS Club Championship Kick-Off] Team Falcons vs Gen.G Mobil1 Rac
+ ing | Playoffs
+DTSTART;TZID=Europe/Paris:20261212T171500
+DTEND;TZID=Europe/Paris:20261212T181500
+DESCRIPTION:Compétition : RLCS Club Championship Kick-Off\nÉtape : Playo
+ ffs\nFormat : BO7\nDonnées : PandaScore
 END:VEVENT
 END:VCALENDAR

@@ -3,20 +3,6 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] THE ONE vs Vitality | Playoffs
-DTSTART;TZID=Europe/Paris:20261211T100000
-DTEND;TZID=Europe/Paris:20261211T130000
-DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
- : BO3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] FURIA vs Spirit | Playoffs
-DTSTART;TZID=Europe/Paris:20261211T130000
-DTEND;TZID=Europe/Paris:20261211T160000
-DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
- : BO3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[PGL Major Singapore] G2 vs Natus Vincere | Playoffs
 DTSTART;TZID=Europe/Paris:20261212T100000
 DTEND;TZID=Europe/Paris:20261212T130000
