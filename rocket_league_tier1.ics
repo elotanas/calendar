@@ -3,26 +3,10 @@ VERSION:2.0
 PRODID:-//Calendrier Rocket League Tier 1//FR
 X-WR-CALNAME:Rocket League - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[RLCS Club Championship Kick-Off] Vitality vs Ninjas in Pyjamas | 
- Playoffs
-DTSTART;TZID=Europe/Paris:20261212T203000
-DTEND;TZID=Europe/Paris:20261212T213000
-DESCRIPTION:Compétition : RLCS Club Championship Kick-Off\nÉtape : Playo
- ffs\nFormat : BO7\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[RLCS Club Championship Kick-Off] Gen.G Mobil1 Racing vs Gentle Ma
- tes | Playoffs
-DTSTART;TZID=Europe/Paris:20261212T214500
-DTEND;TZID=Europe/Paris:20261212T224500
-DESCRIPTION:Compétition : RLCS Club Championship Kick-Off\nÉtape : Playo
- ffs\nFormat : BO7\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[RLCS Club Championship Kick-Off] Team Falcons vs Twisted Minds | 
- Playoffs
-DTSTART;TZID=Europe/Paris:20261213T171500
-DTEND;TZID=Europe/Paris:20261213T181500
+SUMMARY:[RLCS Club Championship Kick-Off] Gen.G Mobil1 Racing vs Twisted M
+ inds | Playoffs
+DTSTART;TZID=Europe/Paris:20261213T194500
+DTEND;TZID=Europe/Paris:20261213T204500
 DESCRIPTION:Compétition : RLCS Club Championship Kick-Off\nÉtape : Playo
  ffs\nFormat : BO7\nDonnées : PandaScore
 END:VEVENT

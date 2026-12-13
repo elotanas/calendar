@@ -3,18 +3,19 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] G2 vs THE ONE | Playoffs
-DTSTART;TZID=Europe/Paris:20261213T073000
-DTEND;TZID=Europe/Paris:20261213T103000
-DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
- : BO3\nDonnées : PandaScore
+SUMMARY:[CCT Europe Contenders #12] BoysBand vs Young27 | Playoffs
+DTSTART;TZID=Europe/Paris:20261213T224500
+DTEND;TZID=Europe/Paris:20261214T014500
+DESCRIPTION:Compétition : CCT Europe Contenders #12\nÉtape : Playoffs\nF
+ ormat : BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PGL Major Singapore] Natus Vincere vs FURIA | Playoffs
-DTSTART;TZID=Europe/Paris:20261213T110000
-DTEND;TZID=Europe/Paris:20261213T160000
-DESCRIPTION:Compétition : PGL Major Singapore\nÉtape : Playoffs\nFormat 
- : BO5\nDonnées : PandaScore
+SUMMARY:[ESL Challenger League Europe Finals] BASEMENT BOYS vs MOUZ NXT | 
+ Playoffs
+DTSTART;TZID=Europe/Paris:20261214T150000
+DTEND;TZID=Europe/Paris:20261214T180000
+DESCRIPTION:Compétition : ESL Challenger League Europe Finals\nÉtape : P
+ layoffs\nFormat : BO3\nDonnées : PandaScore
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[DraculaN] Heroic vs PURE | Group B
