@@ -3,17 +3,10 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[CCT Europe Contenders #12] BoysBand vs Young27 | Playoffs
-DTSTART;TZID=Europe/Paris:20261213T224500
-DTEND;TZID=Europe/Paris:20261214T014500
-DESCRIPTION:Compétition : CCT Europe Contenders #12\nÉtape : Playoffs\nF
- ormat : BO3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[ESL Challenger League Europe Finals] BASEMENT BOYS vs MOUZ NXT | 
- Playoffs
-DTSTART;TZID=Europe/Paris:20261214T150000
-DTEND;TZID=Europe/Paris:20261214T180000
+SUMMARY:[ESL Challenger League Europe Finals] MOUZ NXT vs Fire Flux Esport
+ s | Playoffs
+DTSTART;TZID=Europe/Paris:20261215T150000
+DTEND;TZID=Europe/Paris:20261215T180000
 DESCRIPTION:Compétition : ESL Challenger League Europe Finals\nÉtape : P
  layoffs\nFormat : BO3\nDonnées : PandaScore
 END:VEVENT
