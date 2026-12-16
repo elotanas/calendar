@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[DraculaN] Heroic vs PURE | Group B
-DTSTART;TZID=Europe/Paris:20261216T130000
-DTEND;TZID=Europe/Paris:20261216T160000
-DESCRIPTION:Compétition : DraculaN\nÉtape : Group B\nFormat : BO3\nDonn
- ées : PandaScore
+SUMMARY:[Punto Gamers Cup] 9z vs LA FALCONETA | Playoffs
+DTSTART;TZID=Europe/Paris:20261219T170000
+DTEND;TZID=Europe/Paris:20261219T200000
+DESCRIPTION:Compétition : Punto Gamers Cup\nÉtape : Playoffs\nFormat : B
+ O3\nDonnées : PandaScore
 END:VEVENT
 END:VCALENDAR
