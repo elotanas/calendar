@@ -3,14 +3,6 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[ESL Challenger League Europe Finals] MOUZ NXT vs Fire Flux Esport
- s | Playoffs
-DTSTART;TZID=Europe/Paris:20261215T150000
-DTEND;TZID=Europe/Paris:20261215T180000
-DESCRIPTION:Compétition : ESL Challenger League Europe Finals\nÉtape : P
- layoffs\nFormat : BO3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[DraculaN] Heroic vs PURE | Group B
 DTSTART;TZID=Europe/Paris:20261216T130000
 DTEND;TZID=Europe/Paris:20261216T160000
