@@ -3,6 +3,28 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
+SUMMARY:[ESEA European Finals] VP.Prodigy vs ryba67 | Playoffs
+DTSTART;TZID=Europe/Paris:20261217T193000
+DTEND;TZID=Europe/Paris:20261217T223000
+DESCRIPTION:Compétition : ESEA European Finals\nÉtape : Playoffs\nFormat
+  : BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DraculaN] Heroic vs BBL | Playoffs
+DTSTART;TZID=Europe/Paris:20261217T200000
+DTEND;TZID=Europe/Paris:20261217T230000
+DESCRIPTION:Compétition : DraculaN\nÉtape : Playoffs\nFormat : BO3\nDonn
+ ées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CCT Europe Contenders #12] Young27 vs TrafficPills Esports | Play
+ offs
+DTSTART;TZID=Europe/Paris:20261217T224500
+DTEND;TZID=Europe/Paris:20261218T014500
+DESCRIPTION:Compétition : CCT Europe Contenders #12\nÉtape : Playoffs\nF
+ ormat : BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Punto Gamers Cup] 9z vs LA FALCONETA | Playoffs
 DTSTART;TZID=Europe/Paris:20261219T170000
 DTEND;TZID=Europe/Paris:20261219T200000
