@@ -111,9 +111,9 @@ DTEND;TZID=Europe/Paris:20270606T200000
 DESCRIPTION:Compétition : Bundesliga\nDonnées fournies par HandballAPI.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[France (F)] Norway vs France
-DTSTART;TZID=Europe/Paris:20261218T203000
-DTEND;TZID=Europe/Paris:20261218T223000
+SUMMARY:[France (F)] France vs Germany
+DTSTART;TZID=Europe/Paris:20261220T180000
+DTEND;TZID=Europe/Paris:20261220T200000
 DESCRIPTION:Compétition : EHF Euro\, Women\, Knockout stage\nDonnées fou
  rnies par HandballAPI.
 END:VEVENT
