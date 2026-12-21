@@ -3,6 +3,13 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
+SUMMARY:[LG UltraGear Cup] WW Team vs Young27 | Group B
+DTSTART;TZID=Europe/Paris:20261223T070000
+DTEND;TZID=Europe/Paris:20261223T083000
+DESCRIPTION:Compétition : LG UltraGear Cup\nÉtape : Group B\nFormat : BO
+ 1\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CyberClash] Team Nemesis vs Young27 | Playoffs
 DTSTART;TZID=Europe/Paris:20261225T160000
 DTEND;TZID=Europe/Paris:20261225T190000
