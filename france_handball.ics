@@ -34,8 +34,8 @@ DESCRIPTION:Compétition : Bundesliga\nDonnées fournies par HandballAPI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[France (M)] Frisch Auf Göppingen vs TVB 1898 Stuttgart
-DTSTART;TZID=Europe/Paris:20270318T180000
-DTEND;TZID=Europe/Paris:20270318T200000
+DTSTART;TZID=Europe/Paris:20270318T190000
+DTEND;TZID=Europe/Paris:20270318T210000
 DESCRIPTION:Compétition : Bundesliga\nDonnées fournies par HandballAPI.
 END:VEVENT
 BEGIN:VEVENT
@@ -46,8 +46,8 @@ DESCRIPTION:Compétition : Bundesliga\nDonnées fournies par HandballAPI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[France (M)] TBV Lemgo vs TVB 1898 Stuttgart
-DTSTART;TZID=Europe/Paris:20270401T180000
-DTEND;TZID=Europe/Paris:20270401T200000
+DTSTART;TZID=Europe/Paris:20270401T190000
+DTEND;TZID=Europe/Paris:20270401T210000
 DESCRIPTION:Compétition : Bundesliga\nDonnées fournies par HandballAPI.
 END:VEVENT
 BEGIN:VEVENT
