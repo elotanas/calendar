@@ -3,13 +3,6 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[LG UltraGear Cup] LUNTIKI vs Young27 | Playoffs
-DTSTART;TZID=Europe/Paris:20261224T140000
-DTEND;TZID=Europe/Paris:20261224T170000
-DESCRIPTION:Compétition : LG UltraGear Cup\nÉtape : Playoffs\nFormat : B
- O3\nDonnées : PandaScore
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[CyberClash] Team Nemesis vs Young27 | Playoffs
 DTSTART;TZID=Europe/Paris:20261225T160000
 DTEND;TZID=Europe/Paris:20261225T190000
