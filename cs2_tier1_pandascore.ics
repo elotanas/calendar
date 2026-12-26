@@ -3,9 +3,16 @@ VERSION:2.0
 PRODID:-//Calendrier CS2 Tier 1//FR
 X-WR-CALNAME:CS2 - Matchs Tier 1
 BEGIN:VEVENT
-SUMMARY:[CyberClash] Team Nemesis vs Young27 | Playoffs
-DTSTART;TZID=Europe/Paris:20261225T160000
-DTEND;TZID=Europe/Paris:20261225T190000
+SUMMARY:[GLuck Community RAVE] YATOROGOD vs VP.Prodigy | Playoffs
+DTSTART;TZID=Europe/Paris:20261226T120000
+DTEND;TZID=Europe/Paris:20261226T150000
+DESCRIPTION:Compétition : GLuck Community RAVE\nÉtape : Playoffs\nFormat
+  : BO3\nDonnées : PandaScore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CyberClash] LUNTIKI vs Young27 | Playoffs
+DTSTART;TZID=Europe/Paris:20261226T130000
+DTEND;TZID=Europe/Paris:20261226T160000
 DESCRIPTION:Compétition : CyberClash\nÉtape : Playoffs\nFormat : BO3\nDo
  nnées : PandaScore
 END:VEVENT
